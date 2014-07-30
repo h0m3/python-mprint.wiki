@@ -29,4 +29,4 @@ Simple _Hello World_, no colors or anything:
 
 ### Information
 
-* cprintln return the terminal to the default state before continuing the application, so, you can print anything else with python normal print or use applications output normally without interference from cprint.
+cprintln return the terminal to the default state before continuing the application, so, you can print anything else with python normal print or use applications output normally without interference from cprint.
