@@ -20,13 +20,10 @@ cprint has a few requirements, nothing that a majority of computers/devices cant
 
 ## Usage
 
-Just download a copy of cprint, paste the scripts inside your software's folder and import cprint.
-
-* If you're using Python 3, import cprint with the command: `import c3print`
-* If you're using Python 2, import cprint with the command: `import cprint`
+Just download a copy of cprint, paste the scripts inside your software's folder and import cprint with the command: `import cprint`
 
 You can also import all function of cprint inside your software, this is the recommended approach, since all commands starts with the letter **c** and for that, cant interfeer with the normal funcionalities of your software. 
-Use `from cprint import *` to import the cprint functions directly. For Python 3 use `from c3print import *`.
+Use `from cprint import *` to import the cprint functions directly.
 
 ## Getting started
 
