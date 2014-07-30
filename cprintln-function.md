@@ -11,7 +11,7 @@ You can optionally set a [background color](https://github.com/drhoome/cprint/wi
 `cprintln([text/tags],(background))`
 
 > * [arg] = Obrigatory Argument
-> * (arg) = Optional Argument
+> * {arg} = Optional Argument
 
 ### Examples
 
