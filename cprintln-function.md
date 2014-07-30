@@ -8,8 +8,7 @@ You can optionally set a [background color](https://github.com/drhoome/cprint/wi
 
 ### Usage
 
-`cprintln([text/tags],(background))`
-
+`cprintln([text/tags],{background})`
 > * [arg] = Obrigatory Argument
 > * {arg} = Optional Argument
 
