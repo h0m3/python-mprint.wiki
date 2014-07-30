@@ -1,6 +1,6 @@
 ### What Is
 
-Is the main function of cprint, it can print coloured text using [https://github.com/drhoome/cprint/wiki/tags](predefined tags).
+Is the main function of cprint, it can print coloured text using [predefined tags](https://github.com/drhoome/cprint/wiki/tags).
 
 You can optionally set a background color for your text.
 
