@@ -2,7 +2,7 @@
 
 Is the main function of cprint, it can print coloured text using [predefined tags](https://github.com/drhoome/cprint/wiki/tags).
 
-You can optionally set a background color for your text.
+You can optionally set a [background color](https://github.com/drhoome/cprint/wiki/background-colors) for your text.
 
 ### Usage
 
