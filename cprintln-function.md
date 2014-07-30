@@ -29,5 +29,4 @@ Simple _Hello World_, no colors or anything:
 
 ### Information
 
-* cprint return the terminal to the default state before continuing the application, so, you can print anything else with python normal print or use applications output normally without interference from cprint.
-* cprint does not add a new line to the end of the sentence, you can solve this by using the cprintln function.
+* cprintln return the terminal to the default state before continuing the application, so, you can print anything else with python normal print or use applications output normally without interference from cprint.
