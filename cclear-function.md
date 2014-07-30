@@ -22,4 +22,4 @@ Clear the screen and fill the background with blue color
 
 ### Information
 
-cclean will use that background color until you clean again the background, use [cprint](https://github.com/drhoome/cprint/wiki/cprint-function)/[cprintln](https://github.com/drhoome/cprint/wiki/cprintln-function) function or reset colors using creset function.
+cclean will use that background color until you clean again the background, use [cprint](https://github.com/drhoome/cprint/wiki/cprint-function)/[cprintln](https://github.com/drhoome/cprint/wiki/cprintln-function) function or reset colors/decoration using creset function.
