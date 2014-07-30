@@ -6,10 +6,10 @@ You can optionally set a [background color](https://github.com/drhoome/cprint/wi
 
 ### Usage
 
-`cprint([text/tags],(background))`
+`cprint([text/tags],{background})`
 
 > * [arg] = Obrigatory Argument
-> * (arg) = Optional Argument
+> * {arg} = Optional Argument
 
 ### Examples
 
