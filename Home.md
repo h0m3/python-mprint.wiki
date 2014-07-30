@@ -28,4 +28,4 @@ Use `from cprint import *` to import the cprint functions directly. For Python 3
 
 ## Getting started
 
-This wiki has all functionalities of cprint listed, but, you can start by the cprint function, that is the main functionality of cprint.
+This wiki has all functionalities of cprint listed, but, you can start by the [cprint function](https://github.com/drhoome/cprint/wiki/cprint-function), that is the main functionality of cprint.
