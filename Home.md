@@ -9,6 +9,8 @@ cprint has a few requirements, nothing that a majority of computers/devices cant
  * Linux, OS X, BSD, Solaris, among others.
 * A framebuffer compatible, 16 colors support console.³
 * Python's os and sys modules.
+* sh's clear function (or compatible)
+ * bash, csh, ksh, busybox and other also work.
 
 > ¹ Maybe cprint works with lower versions than 2.5, i couldnt risk since i never tested those versions, but, you can just catch the exception and try out (if possible, send me a feedback so i can adapt the code to work with older versions).
 
