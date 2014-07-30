@@ -1,5 +1,3 @@
-# Welcome
-
 cprint is a small python module that can print coloured text into a Unix console, userful for console logging and text-based applications.
 
 ## Requirements
