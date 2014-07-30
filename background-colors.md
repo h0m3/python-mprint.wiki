@@ -1,0 +1,19 @@
+You can optionally set background colors to the cprint, cprintln and cclear functions as optional argument
+
+### Avaliable colors
+
+* default - The Default color of the terminal
+* black
+* red
+* green
+* yellow
+* blue
+* pink
+* cyan
+* gray
+
+### Example using cprint
+
+Hello world text with yellow background:
+
+`cprint("Hello World","yellow")`
