@@ -1,4 +1,4 @@
-You can optionally set background colors to the cprint, cprintln and cclear functions as optional argument
+You can optionally set background colors to the [cprint](https://github.com/drhoome/cprint/wiki/cprint-function), cprintln and cclear functions as optional argument
 
 ### Avaliable colors
 
