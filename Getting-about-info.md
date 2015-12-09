@@ -1,1 +1,0 @@
-You can get about information using the cabout function. Just type `cabout()` in your console/script.
