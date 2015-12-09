@@ -20,6 +20,22 @@ And you're ready.
 
 Since Windows-based systems does not have support for ANSI Escape Sequencies, mprint has the 'colorama' package as dependecy for Windows-based terminals, on Unix Systems, there's no dependecy.
 
+## Importing
+
+All the package is in the mprint module, so, for you to use, just import it like:
+
+```python
+from mprint import mprint
+```
+
+Then you can use the functions like `mprint.mclear()` or `mprint.mprintln("Hello World!")`.
+
+```python
+from mprint.mprint import *
+```
+Then you can use the functions like `mclear()` or `mprintln("Hello World!")`.
+
+
 ## Usage
 
 You can start by checking our [Markup Language] (https://github.com/h0m3/python-mprint/wiki/Markup-Language) or see what [Functions](https://github.com/h0m3/python-mprint/wiki/Functions) are avaliable for you.
