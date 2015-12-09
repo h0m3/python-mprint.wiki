@@ -25,7 +25,7 @@ mprint.formatTable["hidden"] = 7
 
 After using this example, you can use the hidden tag. And will fire the escape sequency 7.
 
-# The colorTable.
+# The colorTable
 
 The `colorTable` has all the colors from color and bgcolor uses, by default its look like:
 
