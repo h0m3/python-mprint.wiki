@@ -4,7 +4,7 @@ mprint is a Python module who allows easly coloring and formatting for your CLI 
 
 ## Requirements
 
-Any Unix or DOS based console who support color output and Python 2.7 or above.
+Any Unix or DOS based console who support color output via ANSI Escape Sequencies and Python 2.7 or above.
 
 ## Instalation
 
