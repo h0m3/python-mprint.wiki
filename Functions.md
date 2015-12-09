@@ -12,7 +12,7 @@ All the functions are inside the `mprint` module, so you need to import the mpri
 
 ## mprint
 
-The `mprint` function prints on screen the text based on tags, you can use as normal print function and print plain text or use our Markup Language.
+The `mprint` function prints on screen the text based on tags, you can use as normal print function and print plain text or use our [Markup Language](https://github.com/h0m3/python-mprint/wiki/Our-Markup-Language).
 
 Arguments | Description | Type
 ----------|-------------|-----
@@ -58,7 +58,6 @@ mprint.mclear()
 
 This function resets the terminal for the default color and formatting schema, it not clear the screen, so, you can use at any point of your code. This is faster than `mprint.mprint("<normal><color default><bgcolor default>")` since use alot less processing.
 
-
 Returns: `(None)`
 
 **Example**
@@ -69,7 +68,7 @@ mprint.mreset()
 
 ## markup
 
-This functions is used by mprint and mprintln to print result on screen, and this function process all the tags. You can pass a markup string and it will return the Escape Sequency based string that you can handle if you like, without printing on screen.
+This functions is used by mprint and mprintln to print result on screen, and this function process all the tags. You can pass a [markup](https://github.com/h0m3/python-mprint/wiki/Our-Markup-Language) string and it will return the Escape Sequency based string that you can handle if you like, without printing on screen.
 
 Arguments | Description | Type
 ----------|-------------|-----
