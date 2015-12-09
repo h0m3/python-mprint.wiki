@@ -1,30 +1,27 @@
-cprint is a small python module that can print coloured text into a Unix console, userful for console logging and text-based applications.
+Welcome to the mprint,
+
+mprint is a Python module who allows easly coloring and formatting for your CLI based text.
 
 ## Requirements
 
-cprint has a few requirements, nothing that a majority of computers/devices cant handle.
+Any Unix or DOS based console who support color output and Python 2.7 or above.
 
-* Python version 2.5 or newest.¹
-* A Unix based (POSIX compliant) operating system.²
- * Linux, OS X, BSD, Solaris, among others.
-* A framebuffer compatible, 16 colors support console.³
-* Python's os and sys modules.
-* sh's clear function (or compatible)
- * bash, csh, ksh, busybox and other also work.
+## Instalation
 
-> ¹ Maybe cprint works with lower versions than 2.5, i couldnt risk since i never tested those versions, but, you can just catch the exception and try out (if possible, send me a feedback so i can adapt the code to work with older versions).
+mprint acts like any other Python package, just clone and:
 
-> ² Sorry about users of another operating systems, especially Windows. System's that aren't compliant with POSIX (specially Windows/DOS) don't have support for Unix escape characters, that is the main engine of this software.
+```python
+python ./setup.py install
+```
 
-> ³ There's no need for VESA, X or GUI. Any console that can display colors can run cprint, it also works with terminal emulators.
+And you're ready.
+
+## Dependecies
+
+Since Windows-based systems does not have support for ANSI Escape Sequencies, mprint has the 'colorama' package as dependecy for Windows-based terminals, on Unix Systems, there's no dependecy.
 
 ## Usage
 
-Just download a copy of cprint, paste the scripts inside your software's folder and import cprint with the command: `import cprint`
+You can start by checking our [Markup Language] (https://github.com/h0m3/python-mprint/wiki/Markup-Language) or see what [Functions](https://github.com/h0m3/python-mprint/wiki/Functions) are avaliable for you.
 
-You can also import all function of cprint inside your software, this is the recommended approach, since all commands starts with the letter **c** and for that, cant interfeer with the normal funcionalities of your software. 
-Use `from cprint import *` to import the cprint functions directly.
-
-## Getting started
-
-This wiki has all functionalities of cprint listed, but, you can start by the [cprint function](https://github.com/drhoome/cprint/wiki/cprint-function), that is the main functionality of cprint.
+If you still don't know how to use it, check our [Examples] (https://github.com/h0m3/python-mprint/wiki/Markup-Examples), they are very simple and direct.
