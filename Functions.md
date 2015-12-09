@@ -4,11 +4,11 @@ All the functions are inside the `mprint` module, so you need to import the mpri
 
 **Functions**
 
-- [mprint]()
-- [mprintln]()
-- [mclear]()
-- [mreset]()
-- [markup]()
+- [mprint](https://github.com/h0m3/python-mprint/wiki/Functions#mprint)
+- [mprintln](https://github.com/h0m3/python-mprint/wiki/Functions#mprintln)
+- [mclear](https://github.com/h0m3/python-mprint/wiki/Functions#mclear)
+- [mreset](https://github.com/h0m3/python-mprint/wiki/Functions#mreset)
+- [markup](https://github.com/h0m3/python-mprint/wiki/Functions#markup)
 
 ## mprint
 
