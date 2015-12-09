@@ -26,7 +26,7 @@ That we used to test our markup engine.
 But, since our engine is relative new, its not close to big html languages and cannot handle errors so nicely, for that, we made a short list of problems that you can expect:
 
 - You cannot close tags that isn't open, doing that will generate an exception, and if you handle that exception, you will only get unexpected results.
-- You cannot use unknown, not predeterminated tags, doing that will generate an exception, and if you handle that exception, you will only get unexpected results.
+- You cannot use [unknown, not predeterminated tags](https://github.com/h0m3/python-mprint/wiki/Formatting-Color-Tables), doing that will generate an exception, and if you handle that exception, you will only get unexpected results.
 - You can leave open tags normally, this is a feature, not a bug.
 - You can add ramdom arguments to tags, they will only be ignored. But if the tags is expecting arguments, it will generate an Exception.
 - Since our engine is relative new and simple, another problems may occur. If that happens to you, please, fill a issue report.
