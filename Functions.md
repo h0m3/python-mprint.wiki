@@ -1,6 +1,6 @@
 Here are all the functions of mprint, with description, arguments and result.
 
-All the functions are inside the `mprint` module, so you need to import the mprint module.
+All the output functions are inside the `mprint` module, so you need to import the mprint module.
 
 **Functions**
 
@@ -25,7 +25,7 @@ Optional Argument | Description | Type | Default
 color | Default color for your text | str | ["default"](https://github.com/h0m3/python-mprint/wiki/Our-Markup-Language)
 symbol | Pre-text symbol to be shown | str | ""
 
-Returns: `(None)`
+**Return:** `(None)`
 
 **Example**
 
@@ -35,7 +35,7 @@ mprint.mprint("<color blue><bold>Hello</bold> World!\n</color>",color="red",symb
 
 # mprintln
 
-The `mprint` function only print on screen but not add a new line at the end of the data stream, the `mprintln` function does that, its a simple shortcut to mprint(string+"\n").
+The `mprintlm` function only print on screen but add a new line at the end of the data stream, its a simple shortcut to mprint(string+"\n"), but lighter.
 
 Argument | Description | Type
 ----------|-------------|-----
@@ -46,7 +46,7 @@ Optional Argument | Description | Type | Default
 color | Default color for your text | str | ["default"](https://github.com/h0m3/python-mprint/wiki/Markup-Language#colors)
 symbol | Pre-text symbol to be shown | str | ""
 
-Returns: `(None)`
+**Return:** `(None)`
 
 **Example**
 
@@ -64,7 +64,7 @@ Optional Argument | Description | Type | Default
 ------------------|-------------|------|--------
 color | Color to clear the screen | str | ["default"](https://github.com/h0m3/python-mprint/wiki/Markup-Language#colors)
 
-Returns: `(None)`
+**Return:** `(None)`
 
 **Example**
 
@@ -76,7 +76,7 @@ mprint.mclear()
 
 This function resets the terminal for the default color and formatting schema, it not clear the screen, so, you can use at any point of your code. This is faster than `mprint.mprint("<normal><color default><bgcolor default>")` since use alot less processing.
 
-Returns: `(None)`
+**Return:** `(None)`
 
 **Example**
 
@@ -86,13 +86,13 @@ mprint.mreset()
 
 ## markup
 
-This functions is used by mprint and mprintln to print result on screen, and this function process all the tags. You can pass a [markup](https://github.com/h0m3/python-mprint/wiki/Our-Markup-Language) string and it will return the Escape Sequency based string that you can handle if you like, without printing on screen.
+This functions is used by mprint and mprintln to print result on screen, and this function process all the tags. You can pass a [markup](https://github.com/h0m3/python-mprint/wiki/Our-Markup-Language) string and it will return the Escape Sequency based string without printing on screen.
 
-Arguments | Description | Type
+Argument | Description | Type
 ----------|-------------|-----
 string | String with text and markup to process | str
 
-Returns: `(str) String processed using Escape Sequency`
+**Return:** `(str)` String processed using Escape Sequency
 
 **Example**
 
