@@ -41,3 +41,5 @@ Then you can use the functions like `mclear()` or `mprintln("Hello World!")`.
 You can start by checking our [Markup Language] (https://github.com/h0m3/python-mprint/wiki/Markup-Language) or see what [Functions](https://github.com/h0m3/python-mprint/wiki/Functions) are avaliable for you.
 
 If you still don't know how to use it, check our [Examples] (https://github.com/h0m3/python-mprint/wiki/Markup-Examples), they are very simple and direct.
+
+mprint also has an input module, called `minput`, [check it out] (https://github.com/h0m3/python-mprint/wiki/Getting-information-with-minput).
