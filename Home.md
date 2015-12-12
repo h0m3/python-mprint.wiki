@@ -6,7 +6,7 @@ mprint is a Python module who allows easly coloring and formatting for your CLI 
 
 Any Unix or DOS based console who support color output via ANSI Escape Sequencies and Python 2.7 or above.
 
-## Windows/DOS Dependencies
+### Windows/DOS Dependencies
 
 Since Windows-based systems does not have support for ANSI Escape Sequencies, mprint has the 'colorama' package as dependecy for Windows-based terminals, on Unix Systems, there's no dependecy.
 
