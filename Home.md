@@ -2,27 +2,31 @@ Welcome to the mprint,
 
 mprint is a Python module who allows easly coloring and formatting for your CLI based text.
 
-## Requirements
+# Requirements
 
 Any Unix or DOS based console who support color output via ANSI Escape Sequencies and Python 2.7 or above.
 
-## Instalation
-
-mprint acts like any other Python package, just clone and:
-
-```python
-python ./setup.py install
-```
-
-And you're ready.
-
-## Dependecies
+## Windows/DOS Dependencies
 
 Since Windows-based systems does not have support for ANSI Escape Sequencies, mprint has the 'colorama' package as dependecy for Windows-based terminals, on Unix Systems, there's no dependecy.
 
-## Importing
+# Instalation
 
-All the package is in the mprint module, so, for you to use, just import it like:
+mprint acts like any other Python package, just clone and:
+
+```shell
+python ./setup.py install
+```
+
+You can also install the master/stable version using pip/easy_install
+
+```shell
+pip install mprint
+```
+
+# Usage
+
+The main output functions are in the mprint module, so, for you to use, just import it like:
 
 ```python
 from mprint import mprint
@@ -36,7 +40,7 @@ from mprint.mprint import *
 Then you can use the functions like `mclear()` or `mprintln("Hello World!")`.
 
 
-## Usage
+# Help
 
 You can start by checking our [Markup Language] (https://github.com/h0m3/python-mprint/wiki/Markup-Language) or see what [Functions](https://github.com/h0m3/python-mprint/wiki/Functions) are avaliable for you.
 
