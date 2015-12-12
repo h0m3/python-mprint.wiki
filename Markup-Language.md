@@ -16,6 +16,7 @@ tab | Add a tabulation to the text
 You also have the shortest version for some arguments
 
 shortest | same as
+---------|--------
 b | bold
 i | italic
 u | underscore
@@ -81,6 +82,7 @@ default|
 There's also some situation colors, that are only "shortcuts" to real colors (not new colors), you can use those shortcuts as normal colors without problem:
 
 shortcut | color
+---------|------
 error | red
 warning | yellow
 info | blue
