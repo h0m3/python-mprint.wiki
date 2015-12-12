@@ -1,6 +1,8 @@
 Now, you can use the minput module to get input information from the user in an easy way.
 
-minput has some input functions for your CLI based project, all based on mprint (and with markup support).
+minput has some input functions for your CLI based project, all based on mprint (and with [markup](https://github.com/h0m3/python-mprint/wiki/Markup-Language) support).
+
+> You can also edit the [formatTable](https://github.com/h0m3/python-mprint/wiki/Formatting-Color-Tables#the-formattable) and [colorTable](https://github.com/h0m3/python-mprint/wiki/Formatting-Color-Tables#the-colortable) using this module. And the [mprint](https://github.com/h0m3/python-mprint/wiki/Functions#mprint) function is also imported together.
 
 You can use minput by importing the module:
 
@@ -16,12 +18,12 @@ from mprint.minput import *
 
 **Functions**
 
-- [mquestion] ()
-- [mpause] ()
-- [minput] ()
-- [mnum_input] ()
-- [is_number] ()
-- [memail_input] ()
+- [mquestion] (https://github.com/h0m3/python-mprint/wiki/Getting-information-with-minput#mquestion)
+- [mpause] (https://github.com/h0m3/python-mprint/wiki/Getting-information-with-minput#mpause)
+- [minput] (https://github.com/h0m3/python-mprint/wiki/Getting-information-with-minput#minput)
+- [mnum_input] (https://github.com/h0m3/python-mprint/wiki/Getting-information-with-minput#mnum_input)
+- [is_number] (https://github.com/h0m3/python-mprint/wiki/Getting-information-with-minput#is_number)
+- [memail_input] (https://github.com/h0m3/python-mprint/wiki/Getting-information-with-minput#memail_input)
 
 # mquestion
 
