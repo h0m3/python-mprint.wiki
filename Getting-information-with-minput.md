@@ -1,4 +1,4 @@
-Now, you can use the minput module to get input information from the user in an easy way.
+You can use the minput module to get input information from the user in an easy way.
 
 minput has some input functions for your CLI based project, all based on mprint (and with [markup](https://github.com/h0m3/python-mprint/wiki/Markup-Language) support).
 
@@ -47,7 +47,7 @@ minput.mquestion("Do you want to install this software?",True)
 
 # mpause
 
-The mpause function pauses the screen and waits for the user to press enter with an message
+The mpause function pauses the screen with a message and wait for the user to press enter.
 
 Optional Argument | Description | Type | Default
 ------------------|-------------|------|--------
@@ -63,13 +63,13 @@ minput.mpause("Press enter...")
 
 # minput
 
-This function mimics Python input function (and raw_input for Python 2) with the difference that its portable to both Python 2 and Python 3 and its already preformatted.
+This function mimics Python input function (and raw_input for Python 2) with the difference that it portable to both Python 2 and Python 3 and has formatting instructions.
 
 Optional Argument | Description | Type | Default
 ------------------|-------------|------|--------
 text | Text that will be displayed to the user | str | ""
 
-**Return:** `(str)` Text that used typed
+**Return:** `(str)` Text that was input
 
 **Example**
 
@@ -88,7 +88,7 @@ Optional Argument | Description | Type | Default
 text | Text that will be displayed to the user | str | ""
 error | Error message that will be displayed to the user | str | "The value is not a number"
 
-**Return:** (str) Number that user typed
+**Return:** `(str)` Number that was input
 
 ```python
 minput.mnum_input("Type your age: ")
@@ -105,7 +105,7 @@ Optional Argument | Description | Type | Default
 text | Text that will be displayed to the user | str | ""
 error | Error message that will be displayed to the user | str | "This doesn't look like an email"
 
-**Return:** `(str)` Email that the user typed
+**Return:** `(str)` Email that was input
 
 ```python
 minput.memail_input("Type your email address: ")
