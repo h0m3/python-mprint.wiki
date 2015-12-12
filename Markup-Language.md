@@ -1,4 +1,4 @@
-Our language consist (by default) of eight tags, are they
+Our language consist (by default) of ten tags, are they
 
 tag | description
 ----|------------
@@ -10,6 +10,15 @@ blink | Set text blinking, may not work in some terminal
 negative | Invert colors of the text
 color | This tag is special to set colors to text
 bgcolor | This tag is special to set background color to text
+br | Add a new line ('\n')
+tab | Add a tabulation to the text
+
+You also have the shortest version for some arguments
+
+shortest | same as
+b | bold
+i | italic
+u | underscore
 
 > Only the color and the bgcolor tags expect arguments (the color)
 
@@ -25,12 +34,13 @@ That we used to test our markup engine.
 
 But, since our engine is relative new, its not close to big html languages and cannot handle errors so nicely, for that, we made a short list of problems that you can expect:
 
-- You cannot close tags that isn't open, doing that will generate an exception, and if you handle that exception, you will only get unexpected results.
-- You cannot use [unknown, not predeterminated tags](https://github.com/h0m3/python-mprint/wiki/Formatting-Color-Tables), doing that will generate an exception, and if you handle that exception, you will only get unexpected results.
+- You cannot close colors that isn't open, doing that will generate unpredictable results.
+- Unknown tags will be completly ignored.
 - You can leave open tags normally, this is a feature, not a bug.
 - You can add ramdom arguments to tags, they will only be ignored. But if the tags is expecting arguments, it will generate an Exception.
 - Since our engine is relative new and simple, another problems may occur. If that happens to you, please, fill a issue report.
 - You cannot use upper case letters, different from HTML, our language is case sensitive and all tags are lower case.
+- You cannot use '<' and '>' symbols outside a tag. This is a [bug](https://github.com/h0m3/python-mprint/issues/6) that we are trying to fix.
 
 ## color tag
 
@@ -67,5 +77,12 @@ magenta|
 cyan|
 white|
 default|
+
+There's also some situation colors, that are only "shortcuts" to real colors (not new colors), you can use those shortcuts as normal colors without problem:
+
+shortcut | color
+error | red
+warning | yellow
+info | blue
 
 > The `default` color sets back the terminal to the default color and undo any color change.
