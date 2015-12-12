@@ -16,6 +16,9 @@ italic | 3
 underscore | 4
 blink | 5
 negative | 6
+b | 1
+i | 3
+u | 4
 
 You can easly add your own tags, since this table is a Python dictionary named `formatTable` inside the mprint module. An example of change is
 
@@ -40,6 +43,9 @@ magenta | 5
 cyan | 6
 white | 7
 default | 9
+error | 1
+warning | 3
+info | 4
 
 You can easly add your own color, since this table is a Python dictionary named `colorTable` inside the mprint module. An example of change is:
 
