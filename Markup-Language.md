@@ -3,17 +3,17 @@ Our language consist (by default) of ten tags, are they
 tag | description
 ----|------------
 normal | Set text to default, removing all formatting, but not colors
-bold | Set text bold, also highlighted in some terminals, you can get "new colors" with bold
+bold | Set text bold. In some terminals you can get "new colors" with bold
 italic | Set text italic, may not work in some terminals
 underscore | Add a line under the text
 blink | Set text blinking, may not work in some terminal
 negative | Invert colors of the text
-color | This tag is special to set colors to text
-bgcolor | This tag is special to set background color to text
+[color] (https://github.com/h0m3/python-mprint/wiki/Markup-Language/color-tag) | This tag set colors to text
+[bgcolor] (https://github.com/h0m3/python-mprint/wiki/Markup-Language/bgcolor-tag) | This tag set background color to text
 br | Add a new line ('\n')
 tab | Add a tabulation to the text
 
-You also have the shortest version for some arguments
+You also have the shortest version for some arguments:
 
 shortest | same as
 ---------|--------
@@ -21,9 +21,9 @@ b | bold
 i | italic
 u | underscore
 
-> Only the color and the bgcolor tags expect arguments (the color)
+> Only the color and the bgcolor tags expect arguments.
 
-## Limitations
+# Limitations
 
 You can normally make alot of combinations to tags, like this example:
 
@@ -31,9 +31,7 @@ You can normally make alot of combinations to tags, like this example:
 mprint.mprintln("<bold><italic><underscore><color blue>Hello </bold><color green>Wor</color>ld!</italic><bold></underscore> Test</bold></color>")
 ```
 
-That we used to test our markup engine.
-
-But, since our engine is relative new, its not close to big html languages and cannot handle errors so nicely, for that, we made a short list of problems that you can expect:
+But, since our engine is relative new, its not close to handle tag good as html engines and cannot fix errors so nicelly, for that, we made a short list of problems that you can expect:
 
 - You cannot close colors that isn't open, doing that will generate unpredictable results.
 - Unknown tags will be completly ignored.
@@ -43,7 +41,7 @@ But, since our engine is relative new, its not close to big html languages and c
 - You cannot use upper case letters, different from HTML, our language is case sensitive and all tags are lower case.
 - You cannot use '<' and '>' symbols outside a tag. This is a [bug](https://github.com/h0m3/python-mprint/issues/6) that we are trying to fix.
 
-## color tag
+# color tag
 
 The color tag is a tag that set the foreground/text color of your string, just use it with a color as argument.
 
@@ -54,7 +52,7 @@ The color tag is a tag that set the foreground/text color of your string, just u
 ```python
 mprint.mprint("<color green>My name is</color> John!")
 ```
-## bgcolor tag
+# bgcolor tag
 
 The bgcolor is reponsable for the background color of your string, just use it with a color as argument.
 
@@ -64,7 +62,7 @@ The bgcolor is reponsable for the background color of your string, just use it w
 mprint.mprint("<bgcolor green>My name is John!</bgcolor>")
 ```
 
-## Colors
+# Colors
 
 This are all the colors accepted by both color and bgcolor tag
 
@@ -79,7 +77,7 @@ cyan|
 white|
 default|
 
-There's also some situation colors, that are only "shortcuts" to real colors (not new colors), you can use those shortcuts as normal colors without problem:
+There's also some "complementary colors", that are only shortcuts to real colors, you can use those shortcuts as normal colors:
 
 shortcut | color
 ---------|------
