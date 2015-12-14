@@ -14,7 +14,7 @@ All the output functions are inside the `mprint` module, so you need to import t
 
 The `mprint` function prints on screen the text based on tags, you can use as normal print function and print plain text or use our [Markup Language](https://github.com/h0m3/python-mprint/wiki/Our-Markup-Language).
 
-You can also add a default color for your string and a pre-text symbol as arguments
+You can also add a default color for your string and a default output, wich can be sys.stderr or a file for example.
 
 Argument | Description | Type
 ----------|-------------|-----
@@ -22,29 +22,27 @@ string | String with text and markup to print | str
 
 Optional Argument | Description | Type | Default
 ------------------|-------------|------|--------
+output | Default output for your text | FILE | sys.stdout
 color | Default color for your text | str | ["default"](https://github.com/h0m3/python-mprint/wiki/Our-Markup-Language)
-symbol | Pre-text symbol to be shown | str | ""
 
 **Return:** `(None)`
 
 **Example**
 
 ```python
-mprint.mprint("<color blue><bold>Hello</bold> World!\n</color>",color="red",symbol="::")
+import sys
+mprint.mprint("<color blue><bold>Hello</bold> World!\n</color>", output=sys.stderr ,color="red")
 ```
 
 # mprintln
 
 The `mprintlm` function only print on screen but add a new line at the end of the data stream, its a simple shortcut to mprint(string+"\n"), but lighter.
 
-Argument | Description | Type
-----------|-------------|-----
-string | String with text and markup to print | str
-
 Optional Argument | Description | Type | Default
 ------------------|-------------|------|--------
+string | String with text and markup to print | str
+output | Default output for your text | FILE | sys.stdout
 color | Default color for your text | str | ["default"](https://github.com/h0m3/python-mprint/wiki/Markup-Language#colors)
-symbol | Pre-text symbol to be shown | str | ""
 
 **Return:** `(None)`
 
