@@ -22,7 +22,7 @@ from mprint.minput import *
 - [mpause] (https://github.com/h0m3/python-mprint/wiki/Getting-information-with-minput#mpause)
 - [minput] (https://github.com/h0m3/python-mprint/wiki/Getting-information-with-minput#minput)
 - [mnum_input] (https://github.com/h0m3/python-mprint/wiki/Getting-information-with-minput#mnum_input)
-- [is_number] (https://github.com/h0m3/python-mprint/wiki/Getting-information-with-minput#is_number)
+- [mis_number] (https://github.com/h0m3/python-mprint/wiki/Getting-information-with-minput#mis_number)
 - [memail_input] (https://github.com/h0m3/python-mprint/wiki/Getting-information-with-minput#memail_input)
 
 # mquestion
