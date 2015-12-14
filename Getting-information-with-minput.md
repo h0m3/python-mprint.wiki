@@ -29,6 +29,8 @@ from mprint.minput import *
 
 The mquestion input expect from the user an yes or no answer for an question, it returns true or false depending of what the user answered.
 
+> This function will raise an [ValueError](https://docs.python.org/3/library/exceptions.html#ValueError) if the user type any odd values here (different from Yes, No, Yep, y, n...)
+
 Argument | Description | Type
 ----------|-------------|-----
 text | Question thay will be outputed to the user | str
@@ -79,16 +81,13 @@ minput.minput("Type your name: ")
 
 # mnum_input
 
-This function is similar to minput, but it only accept numbers, when the user type anything different, it will show a message error and ask to try again 
-
-> this behaviour will be changed in the close future
+This function is similar to minput, but it only accept numbers. If you type something different from a number, it will raise an [ValueError](https://docs.python.org/3/library/exceptions.html#ValueError) exception.
 
 Optional Argument | Description | Type | Default
 ------------------|-------------|------|--------
 text | Text that will be displayed to the user | str | ""
-error | Error message that will be displayed to the user | str | "The value is not a number"
 
-**Return:** `(str)` Number that was input
+**Return:** `(float)` Number that was input
 
 ```python
 minput.mnum_input("Type your age: ")
@@ -96,14 +95,12 @@ minput.mnum_input("Type your age: ")
 
 # memail_input
 
-This function is a simple filter to check if the input from the user is an email, if not, it will show a message error and ask to try again.
+This function is a simple filter to check if the input from the user is an email, if not, it will raise an [ValueError](https://docs.python.org/3/library/exceptions.html#ValueError) exception.
 
-> this behaviour will be changed in the close future
 
 Optional Argument | Description | Type | Default
 ------------------|-------------|------|--------
 text | Text that will be displayed to the user | str | ""
-error | Error message that will be displayed to the user | str | "This doesn't look like an email"
 
 **Return:** `(str)` Email that was input
 
@@ -111,15 +108,15 @@ error | Error message that will be displayed to the user | str | "This doesn't l
 minput.memail_input("Type your email address: ")
 ```
 
-# is_number
+# mis_number
 
 This function check if a value passed is a number (considering floating points with dot and negative numbers).
 
-> This function will be deprecated in the future for the mis_number function.
+> The function is_number is now deprecated and show a warning. Use this one
 
-Optional Argument | Description | Type | Default
-------------------|-------------|------|--------
-number | Value to evaluate | ? | ""
+Argument | Description | Type
+---------|-------------|-----
+number | Value to evaluate | ?
 
 **Return:** `(Bool)` if its number or not
 
