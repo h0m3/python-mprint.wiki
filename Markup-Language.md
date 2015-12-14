@@ -38,7 +38,6 @@ But, since our engine is relative new, its not close to handle tag good as html 
 - You can leave open tags normally, this is a feature, not a bug.
 - You can add ramdom arguments to tags, they will only be ignored. But if the tags is expecting arguments, it will generate an Exception.
 - Since our engine is relative new and simple, another problems may occur. If that happens to you, please, fill a issue report.
-- You cannot use upper case letters, different from HTML, our language is case sensitive and all tags are lower case.
 - You cannot use '<' and '>' symbols outside a tag. This is a [bug](https://github.com/h0m3/python-mprint/issues/6) that we are trying to fix.
 
 # color tag
