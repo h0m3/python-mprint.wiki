@@ -89,6 +89,8 @@ text | Text that will be displayed to the user | str | ""
 
 **Return:** `(float)` Number that was input
 
+**Example**
+
 ```python
 minput.mnum_input("Type your age: ")
 ```
@@ -103,6 +105,8 @@ Optional Argument | Description | Type | Default
 text | Text that will be displayed to the user | str | ""
 
 **Return:** `(str)` Email that was input
+
+**Example**
 
 ```python
 minput.memail_input("Type your email address: ")
